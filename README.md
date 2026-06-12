@@ -1,2 +1,12 @@
-# OnlineQuizSystem
-A beginner-friendly Online Quiz System built using HTML, CSS, and JavaScript that allows users to answer multiple-choice questions, navigate through the quiz, and view their final score instantly.
+# QuizMaster – Online Quiz System
+
+Beginner mini project using HTML, CSS, and JavaScript.
+
+## Features
+- Multiple-choice quiz
+- Score calculation
+- Responsive UI
+- Restart option
+
+## Run
+Open index.html in your browser.
